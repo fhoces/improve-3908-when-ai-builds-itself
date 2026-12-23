@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pdf
+*.zip
+improved/inputs/pages/
+improved/result/
+merges.csv
+commits.csv

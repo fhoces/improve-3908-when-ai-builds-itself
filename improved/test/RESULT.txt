@@ -1,0 +1,12 @@
+MADE UP, FOR EXECUTION ONLY: the test files hold no real data. Results as passed or failed only.
+Date: 2026-12-23. Command: python3 -m pytest -q test. Python 3.11.11, pandas 2.2.3, numpy 1.26.4.
+All tests: passed (107 of 107).
+Second calculation, day by day, under all 48 combinations of the switches, with and without a commits file: passed.
+Other files, start and end dates: passed.
+Planted growth found: passed.
+Edges of the twelve-month window, 29 February included: passed.
+A baseline that begins before 2021: passed (test added at the second check; it fails on the first version of the code).
+The 99th percentile cap: passed.
+Bad input refused: passed.
+Command line and chart: passed.
+Deliberate errors put into the code: 34. Caught: 30 at once, 1 after a test was added. The other 3 change no result (a tie in the window rule, duplicates that cancel, a sort of sorted dates).
